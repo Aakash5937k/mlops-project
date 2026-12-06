@@ -22,7 +22,7 @@ spec:
     spec:
       containers:
         - name: gmr-app
-          image: ghcr.io/aakash5937k/gmr-app:be71ea1
+          image: ghcr.io/aakash5937k/gmr-app:c7287e9
           command: ["gunicorn"]
           args:
             - "-w"
