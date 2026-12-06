@@ -14,7 +14,7 @@ Usage
   python src/2_validation/5_gx_validate_local.py
   python src/2_validation/5_gx_validate_local.py --date 2026-03-23
   python src/2_validation/5_gx_validate_local.py --dataset dam
-  python src/2_validation/5_gx_validate_local.py --dataset rtm --date 2026-03-23
+  python src/2_validation/5_gx_validate_local.py --dataset rtm --date 2025-03-15
 
 .env keys needed
 -----------------

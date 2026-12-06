@@ -13,7 +13,7 @@ pytest
 pytest-cov
 great_expectations==0.17.22
 SQLAlchemy==2.0.48 
-psycopg2-binary==2.9.11
+#psycopg2-binary==2.9.11
 openlineage-python>=1.0.0
 feast
 #feast==0.61.0

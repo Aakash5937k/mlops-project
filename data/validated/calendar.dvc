@@ -1,0 +1,6 @@
+outs:
+- md5: cd53709a14586ddbf014fe107cdf5001.dir
+  size: 22953
+  nfiles: 2
+  hash: md5
+  path: calendar

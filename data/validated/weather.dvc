@@ -1,0 +1,6 @@
+outs:
+- md5: ee0cc1ddf2903c6d1ff4928a12fc9a14.dir
+  size: 651811
+  nfiles: 34
+  hash: md5
+  path: weather

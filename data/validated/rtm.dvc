@@ -1,0 +1,6 @@
+outs:
+- md5: e1ee15da6a54c24c5be84c8227179b6b.dir
+  size: 375758
+  nfiles: 29
+  hash: md5
+  path: rtm
